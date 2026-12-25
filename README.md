@@ -24,3 +24,7 @@ A complete, sell-ready luxury website for a vertical farming systems business. O
 ## Notes
 
 Prices, statistics and client words are sample content for demonstration and should be replaced with the owner's real details before launch.
+
+## Edition II
+
+Scroll progress, pointer-following card glare over the 3D tilt, quick-view previous and next navigation with keyboard support, a bag and wishlist that persist between visits, and a back-to-top control. Fully responsive, with embedded photographic imagery and no build step: open `index.html` in any modern browser.
